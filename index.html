@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Milepost — Find the right RV for your next trip</title>
+<meta name="description" content="Browse trusted RV rentals and for-sale listings with fast inquiry support. From Class A motorhomes to camper vans." />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23e8704a'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+<!-- Utility bar -->
+<div class="utility">
+  <div class="container utility__inner">
+    <div class="utility__left">
+      <span><span class="utility__dot"></span>Verified listings · 12,400 RVs nationwide</span>
+    </div>
+    <div class="utility__right">
+      <a href="tel:18005551234" class="hide-sm">1-800-MILEPOST</a>
+      <a href="#support">Support</a>
+      <a href="#" class="hide-sm">Sign in</a>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header">
+  <div class="container header__inner">
+    <a href="index.html" class="brand">
+      <span class="brand__mark"></span>
+      Milepost<small>EST. 2026</small>
+    </a>
+    <nav class="nav">
+      <a href="search.html" class="active">Rent</a>
+      <a href="search.html?mode=buy">Buy</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#articles">Resources</a>
+      <a href="#how">How it works</a>
+    </nav>
+    <div class="header__cta">
+      <a href="#" class="btn btn--ghost">List your RV</a>
+      <button class="menu-btn" id="menuOpen" aria-label="Open menu">
+        <svg class="icn" viewBox="0 0 24 24" width="20" height="20"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile drawer -->
+<div class="drawer" id="drawer">
+  <div class="drawer__head">
+    <span class="brand"><span class="brand__mark"></span>Milepost</span>
+    <button class="drawer__close" id="menuClose" aria-label="Close menu">
+      <svg class="icn" viewBox="0 0 24 24" width="20" height="20"><path d="M6 6l12 12M18 6l-12 12"/></svg>
+    </button>
+  </div>
+  <a href="search.html">Rent</a>
+  <a href="search.html?mode=buy">Buy</a>
+  <a href="#destinations">Destinations</a>
+  <a href="#articles">Resources</a>
+  <a href="#how">How it works</a>
+  <a href="#" style="margin-top: auto;">List your RV →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__bg-decor"></div>
+  <div class="container hero__grid">
+    <div class="hero__copy reveal">
+      <span class="eyebrow">Issue 01 · The Open Road</span>
+      <h1 class="hero__title">Find the right RV<br/>for your <em>next trip.</em></h1>
+      <p class="hero__sub">Browse trusted RV rentals and for-sale listings with fast inquiry support — from camper vans for weekenders to Class A motorhomes for cross-country runs.</p>
+      <div class="hero__meta">
+        <div class="stat"><b>12.4k</b><span>verified listings</span></div>
+        <div class="stat"><b>2.3hr</b><span>avg response</span></div>
+        <div class="stat"><b>50</b><span>states</span></div>
+      </div>
+    </div>
+
+    <div class="hero__visual reveal" style="transition-delay: .15s;">
+      <div class="hero__photo">
+        <span class="hero__photo-tag">Live · Asheville, NC</span>
+        <img src="https://images.unsplash.com/photo-1533873984035-25970ab07461?w=900&q=80&auto=format&fit=crop" alt="Vintage camper van at golden hour" loading="eager" />
+        <div class="hero__photo-cap">
+          Where the road<br/>becomes the destination.
+          <small>— Milepost Field Notes</small>
+        </div>
+      </div>
+
+      <!-- Search card overlapping photo -->
+      <div class="search-card">
+        <div class="search-tabs" role="tablist">
+          <button class="search-tab active" data-tab="rent">Rent an RV</button>
+          <button class="search-tab" data-tab="buy">Buy an RV</button>
+        </div>
+        <div class="search-grid">
+          <div class="search-field">
+            <label>Where</label>
+            <input type="text" placeholder="City, park, or region" value="Asheville, NC" />
+          </div>
+          <div class="search-field">
+            <label>Dates</label>
+            <input type="text" placeholder="Pick a window" value="Jun 14 — 21" />
+          </div>
+          <div class="search-field">
+            <label>Type</label>
+            <select>
+              <option>Any RV</option>
+              <option>Class A</option>
+              <option>Class B</option>
+              <option>Class C</option>
+              <option>Travel Trailer</option>
+              <option>Fifth Wheel</option>
+              <option>Camper Van</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label>Sleeps</label>
+            <select>
+              <option>2+</option>
+              <option>4+</option>
+              <option>6+</option>
+              <option>8+</option>
+            </select>
+          </div>
+          <a href="search.html" class="search-submit">
+            <svg class="icn" viewBox="0 0 24 24" width="16" height="16"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+            Search
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="trust">
+  <div class="container">
+    <div class="trust__inner reveal-stagger">
+      <div class="trust__item">
+        <span class="trust__icon">
+          <svg class="icn" viewBox="0 0 24 24" width="18" height="18"><path d="M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+        </span>
+        <div>
+          <h4>Verified listings</h4>
+          <p>Every owner and dealer is screened before going live. No bait-and-switch.</p>
+        </div>
+      </div>
+      <div class="trust__item">
+        <span class="trust__icon">
+          <svg class="icn" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>
+        </span>
+        <div>
+          <h4>Transparent pricing</h4>
+          <p>Nightly, weekly, and total trip costs shown upfront. No surprise fees.</p>
+        </div>
+      </div>
+      <div class="trust__item">
+        <span class="trust__icon">
+          <svg class="icn" viewBox="0 0 24 24" width="18" height="18"><path d="M3 12c0-5 4-9 9-9s9 4 9 9"/><path d="M3 12v3a3 3 0 003 3h1v-6H3z"/><path d="M21 12v3a3 3 0 01-3 3h-1v-6h4z"/></svg>
+        </span>
+        <div>
+          <h4>Real human support</h4>
+          <p>Specialists on call seven days a week. Average response in 2.3 hours.</p>
+        </div>
+      </div>
+      <div class="trust__item">
+        <span class="trust__icon">
+          <svg class="icn" viewBox="0 0 24 24" width="18" height="18"><path d="M5 17h14M5 17l-2 2h18l-2-2M5 17V8a3 3 0 013-3h8a3 3 0 013 3v9"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg>
+        </span>
+        <div>
+          <h4>Roadside-ready</h4>
+          <p>Many listings come with 24/7 roadside coverage and damage protection options.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">01 — Browse by Class</span>
+        <h2 class="section-head__title">Pick your <span class="serif-italic">rig</span>.</h2>
+      </div>
+      <p class="section-head__sub">From compact camper vans for weekenders to full-size Class A motorhomes built for cross-country living.</p>
+      <a href="search.html" class="section-head__link">All categories →</a>
+    </div>
+
+    <div class="categories reveal-stagger">
+      <a href="search.html?type=class-a" class="category-card">
+        <span class="num">01</span>
+        <svg viewBox="0 0 80 50" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="14" width="68" height="26" rx="3"/><rect x="6" y="18" width="14" height="10"/><rect x="24" y="18" width="14" height="10"/><rect x="42" y="18" width="14" height="10"/><circle cx="16" cy="42" r="5"/><circle cx="56" cy="42" r="5"/><path d="M70 22l6 4v10h-6"/></svg>
+        <span>Spacious</span>
+        <h4>Class A Motorhome</h4>
+      </a>
+      <a href="search.html?type=class-b" class="category-card">
+        <span class="num">02</span>
+        <svg viewBox="0 0 80 50" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 18 C 4 14, 8 12, 14 12 L 56 12 C 62 12, 66 16, 66 22 L 66 38 L 4 38 Z"/><rect x="20" y="18" width="14" height="10"/><circle cx="16" cy="42" r="5"/><circle cx="52" cy="42" r="5"/></svg>
+        <span>Compact</span>
+        <h4>Camper Van</h4>
+      </a>
+      <a href="search.html?type=class-c" class="category-card">
+        <span class="num">03</span>
+        <svg viewBox="0 0 80 50" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 18 L 18 18 L 22 14 L 30 14 L 30 38 L 2 38 Z"/><rect x="30" y="14" width="40" height="24" rx="2"/><rect x="36" y="20" width="12" height="8"/><circle cx="14" cy="42" r="5"/><circle cx="58" cy="42" r="5"/></svg>
+        <span>Family</span>
+        <h4>Class C</h4>
+      </a>
+      <a href="search.html?type=travel-trailer" class="category-card">
+        <span class="num">04</span>
+        <svg viewBox="0 0 80 50" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 36 L 78 36"/><path d="M10 36 L 12 26 L 14 18 L 60 16 C 66 16, 70 20, 70 26 L 70 36"/><circle cx="22" cy="40" r="4"/><circle cx="56" cy="40" r="4"/><rect x="20" y="22" width="14" height="8"/></svg>
+        <span>Towable</span>
+        <h4>Travel Trailer</h4>
+      </a>
+      <a href="search.html?type=fifth-wheel" class="category-card">
+        <span class="num">05</span>
+        <svg viewBox="0 0 80 50" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 36 L 78 36"/><path d="M14 36 L 14 22 L 22 22 L 22 14 L 70 14 L 70 36"/><circle cx="22" cy="40" r="4"/><circle cx="60" cy="40" r="4"/><rect x="30" y="20" width="14" height="8"/></svg>
+        <span>Premium</span>
+        <h4>Fifth Wheel</h4>
+      </a>
+      <a href="search.html?type=pop-up" class="category-card">
+        <span class="num">06</span>
+        <svg viewBox="0 0 80 50" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 36 L 78 36"/><path d="M10 36 L 26 12 L 60 12 L 70 36"/><circle cx="20" cy="40" r="4"/><circle cx="58" cy="40" r="4"/></svg>
+        <span>Lightweight</span>
+        <h4>Pop-up Trailer</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED LISTINGS -->
+<section class="section" style="padding-top: 0;" id="featured">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow eyebrow--amber">02 — This Week's Picks</span>
+        <h2 class="section-head__title">Featured <span class="serif-italic">finds</span>.</h2>
+      </div>
+      <p class="section-head__sub">Hand-selected listings from verified owners and dealers. Booking up fast for summer.</p>
+      <a href="search.html" class="section-head__link">View all 12,400 RVs →</a>
+    </div>
+
+    <div class="listings reveal-stagger">
+      <a href="listing.html" class="listing-card">
+        <div class="listing-card__media">
+          <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&q=80&auto=format&fit=crop" alt=""  />
+          <span class="listing-card__badge listing-card__badge--featured">Featured</span>
+          <button class="listing-card__heart" aria-label="Save listing">
+            <svg class="icn" viewBox="0 0 24 24" width="16" height="16"><path d="M12 21s-7-5-7-11a4 4 0 017-2.7A4 4 0 0119 10c0 6-7 11-7 11z"/></svg>
+          </button>
+        </div>
+        <div class="listing-card__body">
+          <span class="listing-card__type">Class B Camper Van · 2022</span>
+          <h3 class="listing-card__title">Mercedes Sprinter "Juniper"</h3>
+          <div class="listing-card__meta">
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-7-7-12a7 7 0 0114 0c0 5-7 12-7 12z"/></svg> Asheville, NC</span>
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><path d="M3 18v-6a3 3 0 013-3h12a3 3 0 013 3v6M3 18h18M3 18v3M21 18v3"/></svg> Sleeps 2</span>
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><path d="M3 12h18M5 12V8M19 12V8M5 16v3M19 16v3M9 12V6M15 12V6"/></svg> 19 ft</span>
+          </div>
+          <div class="listing-card__foot">
+            <span class="listing-card__price">$189<small>/night</small></span>
+            <span class="listing-card__cta">View details →</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="listing.html" class="listing-card">
+        <div class="listing-card__media">
+          <img src="https://images.unsplash.com/photo-1517824806704-9040b037703b?w=600&q=80&auto=format&fit=crop" alt=""  />
+          <span class="listing-card__badge">Verified Owner</span>
+          <button class="listing-card__heart" aria-label="Save listing">
+            <svg class="icn" viewBox="0 0 24 24" width="16" height="16"><path d="M12 21s-7-5-7-11a4 4 0 017-2.7A4 4 0 0119 10c0 6-7 11-7 11z"/></svg>
+          </button>
+        </div>
+        <div class="listing-card__body">
+          <span class="listing-card__type">Travel Trailer · 2021</span>
+          <h3 class="listing-card__title">Airstream Bambi 22FB</h3>
+          <div class="listing-card__meta">
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-7-7-12a7 7 0 0114 0c0 5-7 12-7 12z"/></svg> Bend, OR</span>
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><path d="M3 18v-6a3 3 0 013-3h12a3 3 0 013 3v6M3 18h18"/></svg> Sleeps 4</span>
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><path d="M3 12h18M5 12V8M19 12V8"/></svg> 22 ft</span>
+          </div>
+          <div class="listing-card__foot">
+            <span class="listing-card__price">$245<small>/night</small></span>
+            <span class="listing-card__cta">View details →</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="listing.html" class="listing-card">
+        <div class="listing-card__media">
+          <img src="https://images.unsplash.com/photo-1444090542259-0af8fa96557e?w=600&q=80&auto=format&fit=crop" alt=""  />
+          <span class="listing-card__badge listing-card__badge--featured">Featured</span>
+          <button class="listing-card__heart" aria-label="Save listing">
+            <svg class="icn" viewBox="0 0 24 24" width="16" height="16"><path d="M12 21s-7-5-7-11a4 4 0 017-2.7A4 4 0 0119 10c0 6-7 11-7 11z"/></svg>
+          </button>
+        </div>
+        <div class="listing-card__body">
+          <span class="listing-card__type">Class C · 2023</span>
+          <h3 class="listing-card__title">Winnebago View 24D</h3>
+          <div class="listing-card__meta">
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-7-7-12a7 7 0 0114 0c0 5-7 12-7 12z"/></svg> Bozeman, MT</span>
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><path d="M3 18v-6a3 3 0 013-3h12a3 3 0 013 3v6"/></svg> Sleeps 6</span>
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><path d="M3 12h18"/></svg> 25 ft</span>
+          </div>
+          <div class="listing-card__foot">
+            <span class="listing-card__price">$310<small>/night</small></span>
+            <span class="listing-card__cta">View details →</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="listing.html" class="listing-card">
+        <div class="listing-card__media">
+          <img src="https://images.unsplash.com/photo-1533873984035-25970ab07461?w=600&q=80&auto=format&fit=crop" alt=""  />
+          <span class="listing-card__badge">Pet Friendly</span>
+          <button class="listing-card__heart" aria-label="Save listing">
+            <svg class="icn" viewBox="0 0 24 24" width="16" height="16"><path d="M12 21s-7-5-7-11a4 4 0 017-2.7A4 4 0 0119 10c0 6-7 11-7 11z"/></svg>
+          </button>
+        </div>
+        <div class="listing-card__body">
+          <span class="listing-card__type">Class A · 2020</span>
+          <h3 class="listing-card__title">Tiffin Allegro 36LA</h3>
+          <div class="listing-card__meta">
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-7-7-12a7 7 0 0114 0c0 5-7 12-7 12z"/></svg> Austin, TX</span>
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><path d="M3 18v-6a3 3 0 013-3h12a3 3 0 013 3v6"/></svg> Sleeps 8</span>
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><path d="M3 12h18"/></svg> 36 ft</span>
+          </div>
+          <div class="listing-card__foot">
+            <span class="listing-card__price">$425<small>/night</small></span>
+            <span class="listing-card__cta">View details →</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="listing.html" class="listing-card">
+        <div class="listing-card__media">
+          <img src="https://images.unsplash.com/photo-1496080174650-637e3f22fa03?w=600&q=80&auto=format&fit=crop" alt=""  />
+          <span class="listing-card__badge">For Sale</span>
+          <button class="listing-card__heart" aria-label="Save listing">
+            <svg class="icn" viewBox="0 0 24 24" width="16" height="16"><path d="M12 21s-7-5-7-11a4 4 0 017-2.7A4 4 0 0119 10c0 6-7 11-7 11z"/></svg>
+          </button>
+        </div>
+        <div class="listing-card__body">
+          <span class="listing-card__type">Fifth Wheel · 2024</span>
+          <h3 class="listing-card__title">Grand Design Reflection 303RLS</h3>
+          <div class="listing-card__meta">
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-7-7-12a7 7 0 0114 0c0 5-7 12-7 12z"/></svg> Phoenix, AZ</span>
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><path d="M3 18v-6a3 3 0 013-3h12a3 3 0 013 3v6"/></svg> Sleeps 6</span>
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><path d="M3 12h18"/></svg> 33 ft</span>
+          </div>
+          <div class="listing-card__foot">
+            <span class="listing-card__price">$78,500</span>
+            <span class="listing-card__cta">View details →</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="listing.html" class="listing-card">
+        <div class="listing-card__media">
+          <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600&q=80&auto=format&fit=crop" alt=""  />
+          <span class="listing-card__badge">New</span>
+          <button class="listing-card__heart" aria-label="Save listing">
+            <svg class="icn" viewBox="0 0 24 24" width="16" height="16"><path d="M12 21s-7-5-7-11a4 4 0 017-2.7A4 4 0 0119 10c0 6-7 11-7 11z"/></svg>
+          </button>
+        </div>
+        <div class="listing-card__body">
+          <span class="listing-card__type">Class B · 2024</span>
+          <h3 class="listing-card__title">Storyteller Overland Stealth</h3>
+          <div class="listing-card__meta">
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-7-7-12a7 7 0 0114 0c0 5-7 12-7 12z"/></svg> Moab, UT</span>
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><path d="M3 18v-6a3 3 0 013-3h12a3 3 0 013 3v6"/></svg> Sleeps 2</span>
+            <span><svg class="icn" viewBox="0 0 24 24" width="14" height="14"><path d="M3 12h18"/></svg> 21 ft</span>
+          </div>
+          <div class="listing-card__foot">
+            <span class="listing-card__price">$275<small>/night</small></span>
+            <span class="listing-card__cta">View details →</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section" id="how" style="padding-top: 0;">
+  <div class="container">
+    <div class="how reveal">
+      <span class="eyebrow eyebrow--amber">03 — From idea to ignition</span>
+      <h2 style="margin-top: 14px; max-width: 18ch;">Three steps. <span class="serif-italic">Open road.</span></h2>
+
+      <div class="how__steps">
+        <div class="how__step">
+          <div>
+            <div class="how__step-num">i.</div>
+            <h4>Search</h4>
+            <p>Filter by location, dates, RV type, sleeps, and amenities. We'll surface matches from verified hosts and dealers.</p>
+          </div>
+        </div>
+        <div class="how__step">
+          <div>
+            <div class="how__step-num">ii.</div>
+            <h4>Compare</h4>
+            <p>Read transparent specs, pricing, policies, and host details. No hidden fees or surprise add-ons.</p>
+          </div>
+        </div>
+        <div class="how__step">
+          <div>
+            <div class="how__step-num">iii.</div>
+            <h4>Inquire</h4>
+            <p>Send a no-obligation request. Hosts typically respond in under three hours. Hit the road.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ARTICLES -->
+<section class="section" id="articles" style="padding-top: 0;">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">04 — Field Notes</span>
+        <h2 class="section-head__title">First-timer? <span class="serif-italic">Read this.</span></h2>
+      </div>
+      <p class="section-head__sub">Practical guides from people who've spent a few thousand miles behind the wheel.</p>
+      <a href="#" class="section-head__link">All guides →</a>
+    </div>
+
+    <div class="articles reveal-stagger">
+      <a href="#" class="article">
+        <div class="article__media">
+          <img src="https://images.unsplash.com/photo-1545079968-1feb95494244?w=700&q=80&auto=format&fit=crop" alt=""  />
+        </div>
+        <span class="article__cat">Beginner's guide · 8 min read</span>
+        <h3>Your first RV rental: a fool-proof checklist</h3>
+        <span class="article__read">Read article →</span>
+      </a>
+      <a href="#" class="article">
+        <div class="article__media">
+          <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=700&q=80&auto=format&fit=crop" alt=""  />
+        </div>
+        <span class="article__cat">Buying guide · 12 min read</span>
+        <h3>Class A vs Class B vs Class C — what fits your trip?</h3>
+        <span class="article__read">Read article →</span>
+      </a>
+      <a href="#" class="article">
+        <div class="article__media">
+          <img src="https://images.unsplash.com/photo-1532274402911-5a369e4c4bb5?w=700&q=80&auto=format&fit=crop" alt=""  />
+        </div>
+        <span class="article__cat">Trip planning · 6 min read</span>
+        <h3>The 14-day route nobody tells you about</h3>
+        <span class="article__read">Read article →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="support" style="padding-top: 0;">
+  <div class="container">
+    <div class="faq">
+      <div class="reveal">
+        <span class="eyebrow">05 — Questions</span>
+        <h2 style="margin-top: 14px;">Things people<br/><span class="serif-italic">ask us.</span></h2>
+        <p style="margin-top: 18px; color: var(--ink-muted); max-width: 32ch;">Still curious? Our team is on call seven days a week.</p>
+        <a href="#" class="btn btn--ghost" style="margin-top: 22px;">Talk to a specialist →</a>
+      </div>
+
+      <div class="faq__list reveal">
+        <details class="faq__item" open>
+          <summary class="faq__q">Do I need a special license to drive an RV?</summary>
+          <p class="faq__a">In most states, a standard driver's license covers RVs under 26,000 lbs — which is nearly every rental on Milepost. We flag the few exceptions on each listing so you know before you book.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">How does insurance work?</summary>
+          <p class="faq__a">Listings include host-provided coverage by default. Optional protection plans can be added at checkout for additional damage and roadside coverage.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Can I bring my dog?</summary>
+          <p class="faq__a">Many of our hosts welcome pets. Filter by "Pet friendly" on the search page to see only RVs that allow them.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">What if I cancel my trip?</summary>
+          <p class="faq__a">Each host sets their own cancellation policy — flexible, moderate, or strict. The full terms are visible on every listing detail page before you submit an inquiry.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Can I list my RV?</summary>
+          <p class="faq__a">Owner listings will roll out in the next release. Want early access? Get on the list from the footer.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <h3>Milepost</h3>
+        <p>The trusted way to find, compare, and rent RVs across the United States.</p>
+      </div>
+      <div class="footer__col">
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="search.html">Rent an RV</a></li>
+          <li><a href="search.html?mode=buy">Buy an RV</a></li>
+          <li><a href="#">Destinations</a></li>
+          <li><a href="#">Featured listings</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Field Notes</a></li>
+          <li><a href="#">Trust & safety</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="#">Help center</a></li>
+          <li><a href="tel:18005551234">1-800-MILEPOST</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">List your RV</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Milepost · Made for the open road</span>
+      <div class="footer__legal">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
